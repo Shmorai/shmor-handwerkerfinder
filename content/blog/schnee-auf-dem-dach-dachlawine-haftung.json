@@ -1,0 +1,80 @@
+{
+  "eyebrow": "Winter · Dach · Haftung",
+  "title": "Schnee auf dem Dach: Dachlawine, Haftung, Räumen",
+  "description": "Schnee auf dem Dach: Wann haften Hausbesitzer bei einer Dachlawine, was sind Schneefanggitter und Warnschilder und wann sollte ein Dachdecker räumen?",
+  "h1": "Schnee auf dem Dach: Dachlawinen, Haftung und wann ein Profi räumen sollte",
+  "intro": "Nach starkem Schneefall stellt sich vielen Eigentümern die Frage, ob sie das Dach räumen müssen und wer zahlt, wenn eine Dachlawine ein Auto oder einen Passanten trifft. Die Antwort hängt vom Einzelfall und von der Region ab. Dieser Ratgeber fasst zusammen, was der ADAC empfiehlt. Er ist keine Rechtsberatung.",
+  "keywords": [
+    "dachlawine haftung",
+    "schnee vom dach räumen",
+    "schneefanggitter pflicht",
+    "dach räumen lassen kosten",
+    "schneelast dach",
+    "dachlawine auto schaden",
+    "schneewechte warnschild",
+    "dachdecker schnee räumen",
+    "hausbesitzer haftung schnee dach",
+    "schnee auf dem dach gefahr",
+    "dach winter prüfen",
+    "dachlawine versicherung"
+  ],
+  "cardText": "Wann Eigentümer für Dachlawinen haften, wie Schneefanggitter und Warnschilder helfen und wann ein Dachdecker ran sollte.",
+  "sections": [
+    {
+      "h2": "Haften Eigentümer automatisch für eine Dachlawine?",
+      "html": "<p>Nein. Laut ADAC haften Hausbesitzer nicht allein deshalb, weil Schnee oder Eis vom Dach rutscht. Schadensersatz kommt vor allem in Betracht, wenn sie erforderliche Schutzmaßnahmen unterlassen haben. Welche Maßnahmen erforderlich sind, hängt von der regionalen Schneelage ab und kann sich aus örtlichen Vorschriften oder der Bauordnung ergeben.</p>"
+    },
+    {
+      "h2": "Schneefanggitter und Warnschilder",
+      "html": "<p>In schneereichen Gebieten sind nach Angaben des ADAC Schneefanggitter oder Warnschilder nötig, teils auch abhängig von der Dachneigung. Bei Schneewechten sollten gut sichtbare Warnschilder auf die Gefahr hinweisen. In schneearmen Regionen sind bei normalen Wintern in der Regel keine vorsorglichen Maßnahmen erforderlich. Fragen Sie bei Ihrer Gemeinde nach örtlichen Regeln. Ein Schneefanggitter ist Teil der Dacharbeiten: Mehr dazu auf unserer Seite <a href=\"/gewerke/dachdecker/\">Dachdecker</a>.</p>"
+    },
+    {
+      "h2": "Muss ich das Dach täglich räumen?",
+      "html": "<p>Ein tägliches Räumen ist laut ADAC nicht nötig. Prüfen Sie das Dach aber nach heftigen Schneefällen oder bei plötzlichem Tauwetter und warnen Sie bei Bedarf. Lassen Sie es im Zweifel von Fachleuten überprüfen und gegebenenfalls räumen.</p><p>Selbst aufs Dach zu steigen ist gefährlich. Der ADAC nennt es nur mit größter Vorsicht und gesichert, etwa mit Sicherungsseil, vertretbar. Besser: Beauftragen Sie einen Fachbetrieb und lassen Sie sich vorab ein schriftliches Angebot geben. Tipps dazu finden Sie in <a href=\"/ratgeber/handwerker-pruefen/\">Handwerker prüfen</a> und <a href=\"/blog/angebote-richtig-vergleichen/\">Angebote richtig vergleichen</a>.</p>"
+    },
+    {
+      "h2": "Welche Versicherung zahlt?",
+      "html": "<p>Nach Angaben des ADAC zahlt bei verletzten Passanten die private Haftpflicht des Hauseigentümers (selbstgenutztes Haus) oder die Haus- und Grundbesitzerhaftpflicht (vermietete Immobilie). Schäden am Auto deckt in der Regel die Vollkasko ab; bei einer zerstörten Scheibe reicht die Teilkasko. Prüfen Sie Ihre Vertragsbedingungen im Einzelfall.</p>"
+    },
+    {
+      "h2": "Tipps für Autofahrer",
+      "html": "<p>Parken Sie nicht dort, wo Schneelawinen oder Eiszapfen offensichtlich drohen, etwa neben Häusern mit sehr steilen Dächern. Nach Angaben des ADAC kann Autofahrern sonst eine Mitschuld angerechnet werden. Auch Wasserleitungen und Außenhähne sollten im Winter geschützt sein, siehe <a href=\"/blog/wasserleitungen-frostsicher-machen/\">frostsicher machen</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Wann muss ein Dach vom Schnee geräumt werden?",
+      "a": "Eine feste Pflicht für tägliches Räumen gibt es nicht. Nach starkem Schneefall oder bei Tauwetter sollte das Dach geprüft werden. Im Zweifel sollten Fachleute es überprüfen und bei Bedarf räumen."
+    },
+    {
+      "q": "Wer zahlt, wenn eine Dachlawine mein Auto beschädigt?",
+      "a": "Der ADAC nennt in der Regel die Vollkaskoversicherung des Autobesitzers; bei einer zerstörten Scheibe genügt die Teilkasko. Haftet der Eigentümer, kann die Haftpflicht greifen."
+    },
+    {
+      "q": "Ist ein Schneefanggitter Pflicht?",
+      "a": "Das hängt von Region, Dachneigung und örtlichen Vorschriften ab. In schneereichen Gebieten sind Gitter oder Warnschilder häufig nötig. Fragen Sie bei der Gemeinde nach."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADAC: Dachlawine – wer zahlt für Schäden?",
+      "url": "https://www.adac.de/rund-ums-haus/wohnen/recht/dachlawine/"
+    }
+  ],
+  "related": [
+    "gewerke/dachdecker",
+    "blog/winterdienst-raeumpflicht-streupflicht",
+    "blog/wasserleitungen-frostsicher-machen"
+  ],
+  "relatedTitle": "Weitere Winter-Ratgeber",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1643225523483-e2c434191bba",
+    "alt": "Handwerker trägt Dachschindeln über ein Hausdach",
+    "credit": "Zohair Mirza",
+    "creditUrl": "https://unsplash.com/@zamclicks"
+  },
+  "type": "post",
+  "date": "2026-12-08",
+  "updated": "2026-12-08",
+  "slug": "blog/schnee-auf-dem-dach-dachlawine-haftung"
+}
