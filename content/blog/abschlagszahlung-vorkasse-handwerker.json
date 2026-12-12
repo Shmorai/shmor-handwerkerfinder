@@ -1,0 +1,88 @@
+{
+  "eyebrow": "Verbraucherrecht · Zahlung",
+  "title": "Abschlagszahlung beim Handwerker: Was erlaubt ist",
+  "date": "2026-12-12",
+  "updated": "2026-12-12",
+  "type": "post",
+  "slug": "blog/abschlagszahlung-vorkasse-handwerker",
+  "description": "Abschlagszahlung und Vorkasse beim Handwerker: Was § 632a und § 650m BGB erlauben, wann die Vergütung fällig wird und wie Sie sich als Verbraucher schützen.",
+  "h1": "Abschlagszahlung und Vorkasse beim Handwerker: Was Sie zahlen müssen und was nicht",
+  "intro": "Bei größeren Aufträgen verlangen Handwerker oft Geld, bevor die Arbeit fertig ist. Das ist nicht automatisch unzulässig, aber es gibt Grenzen. Dieser Beitrag erklärt verständlich, wann eine Abschlagszahlung üblich ist, was das BGB dazu sagt und wie Sie Ihr Risiko klein halten.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Carpenter%27s_workshop.jpg/1920px-Carpenter%27s_workshop.jpg",
+    "alt": "Werkstatt eines Tischlers mit Werkzeug und Holz",
+    "credit": "Shixart1985 / CC BY 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Carpenter%27s_workshop.jpg"
+  },
+  "keywords": [
+    "abschlagszahlung handwerker",
+    "vorkasse handwerker",
+    "anzahlung handwerker",
+    "abschlagszahlung § 632a bgb",
+    "handwerker verlangt vorkasse",
+    "abschlag bei renovierung",
+    "zahlungsplan handwerker",
+    "wann muss ich handwerker bezahlen",
+    "abschlagsrechnung prüfen",
+    "bauvertrag verbraucher abschlag",
+    "anzahlung küche handwerker",
+    "vorauszahlung handwerkerleistung"
+  ],
+  "cardText": "Was für Abschlag und Vorkasse gilt, wann die Vergütung fällig wird und wie Sie sich schützen.",
+  "sections": [
+    {
+      "h2": "Wann wird die Vergütung beim Handwerker fällig?",
+      "html": "<p>Grundsätzlich wird die Vergütung erst bei der <strong>Abnahme</strong> des Werks fällig (<a href=\"https://www.gesetze-im-internet.de/bgb/__641.html\" rel=\"noopener\">§ 641 BGB</a>). Der Handwerker arbeitet also im Normalfall vor. Abweichende Zahlungspläne sind möglich, wenn sie im Vertrag oder Angebot stehen. Wie die Abnahme abläuft, erklärt unser Beitrag <a href=\"/blog/abnahme-handwerker-checkliste/\">Abnahme beim Handwerker</a>.</p>"
+    },
+    {
+      "h2": "Abschlagszahlung nach § 632a BGB",
+      "html": "<p>Nach <a href=\"https://www.gesetze-im-internet.de/bgb/__632a.html\" rel=\"noopener\">§ 632a BGB</a> kann ein Unternehmer für bereits erbrachte, vertragsgemäße Leistungen eine Abschlagszahlung verlangen, und zwar in Höhe des Wertes dieser Leistungen. Es geht also um Arbeit, die tatsächlich geleistet wurde, nicht um eine pauschale Vorauszahlung. Wegen unwesentlicher Mängel darf die Zahlung nicht verweigert werden.</p><p>Praktisch heißt das: Bei einer Badsanierung kann der Handwerker nach Abschluss der Abbruch- und Rohinstallationsarbeiten eine Abschlagsrechnung stellen. Verlangen Sie eine nachvollziehbare Aufstellung der geleisteten Arbeiten und prüfen Sie sie wie eine Schlussrechnung; Tipps dazu in <a href=\"/blog/handwerkerrechnung-pruefen/\">Handwerkerrechnung prüfen</a>.</p>"
+    },
+    {
+      "h2": "Besondere Regeln für Verbraucherbauverträge (§ 650m BGB)",
+      "html": "<p>Für Verbraucherbauverträge, also Verträge über den Bau eines neuen Hauses oder erhebliche Umbaumaßnahmen, setzt <a href=\"https://www.gesetze-im-internet.de/bgb/__650m.html\" rel=\"noopener\">§ 650m BGB</a> engere Grenzen: Die Abschläge dürfen zusammen 90 Prozent der vereinbarten Gesamtvergütung nicht übersteigen, und der Verbraucher erhält bei der ersten Abschlagszahlung eine Sicherheit von 5 Prozent der Gesamtvergütung. Ob Ihr Auftrag unter diese Regeln fällt, hängt vom Umfang ab. Bei einer kleinen Reparatur ist das in aller Regel nicht der Fall; bei einem großen Umbau kann es so sein. Fragen Sie im Zweifel eine Verbraucherzentrale oder einen Rechtsanwalt.</p>"
+    },
+    {
+      "h2": "Vorkasse: Wann ist sie vertretbar?",
+      "html": "<p>Eine Anzahlung für Material ist bei Sonderanfertigungen (etwa Küche, Fenster, Treppe) nicht ungewöhnlich, weil der Betrieb Teile vorbestellen muss. Prüfen Sie dann:</p><ul><li><strong>Steht die Anzahlung schriftlich im Vertrag</strong> oder Angebot, mit Betrag und Zweck?</li><li><strong>Ist die Höhe angemessen</strong> im Verhältnis zum Materialwert?</li><li><strong>Gibt es einen Zahlungsplan</strong> mit festen Meilensteinen statt eines einzigen großen Betrags?</li><li><strong>Ist der Betrieb nachvollziehbar erreichbar</strong> (Anschrift, Handwerksrolle, Referenzen)? Mehr dazu in unserem Ratgeber <a href=\"/ratgeber/handwerker-pruefen/\">Handwerker prüfen</a>.</li></ul><p>Vorsicht ist geboten, wenn jemand ohne Angebot sofort Bargeld oder eine hohe Vorauszahlung verlangt. Siehe auch unseren Ratgeber zu <a href=\"/ratgeber/notdienst-abzocke/\">Notdienst-Abzocke</a>.</p>"
+    },
+    {
+      "h2": "So zahlen Sie sicher und steuerlich richtig",
+      "html": "<ul><li>Zahlen Sie per <strong>Überweisung</strong> auf das Geschäftskonto des Betriebs, nicht bar. Das schützt Sie und ist Voraussetzung für den <a href=\"/ratgeber/steuerbonus-handwerkerleistungen/\">Steuerbonus nach § 35a EStG</a>.</li><li>Lassen Sie sich für jede Zahlung eine <strong>Rechnung</strong> geben und heben Sie sie auf.</li><li>Zahlen Sie Abschläge nur für <strong>tatsächlich erbrachte Leistungen</strong> und lassen Sie sich den Baufortschritt zeigen.</li><li>Behalten Sie einen <strong>Rest für die Schlussrechnung</strong> zurück, bis die Abnahme erfolgt ist.</li></ul><p>Dieser Beitrag ist eine allgemeine Information und ersetzt keine Rechtsberatung.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Muss ich einem Handwerker eine Anzahlung leisten?",
+      "a": "Nicht automatisch. Grundsätzlich wird die Vergütung bei der Abnahme fällig. Eine Anzahlung oder Abschläge gelten nur, wenn sie vereinbart sind oder Ihnen nach § 632a BGB für bereits erbrachte Leistungen zustehen."
+    },
+    {
+      "q": "Darf der Handwerker einen Abschlag für nicht erbrachte Leistungen verlangen?",
+      "a": "Nach § 632a BGB geht es um den Wert der bereits erbrachten, vertragsgemäßen Leistungen. Eine hohe Vorauszahlung ohne Gegenleistung sollten Sie nur bei einer ausdrücklichen, nachvollziehbaren Vereinbarung leisten."
+    },
+    {
+      "q": "Gilt die 90-Prozent-Grenze für jeden Auftrag?",
+      "a": "Nein. § 650m BGB betrifft Verbraucherbauverträge, also den Bau oder erhebliche Umbauten. Kleinere Handwerkeraufträge fallen in der Regel nicht darunter."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gesetze im Internet: § 632a BGB (Abschlagszahlungen)",
+      "url": "https://www.gesetze-im-internet.de/bgb/__632a.html"
+    },
+    {
+      "title": "Gesetze im Internet: § 641 BGB (Fälligkeit der Vergütung)",
+      "url": "https://www.gesetze-im-internet.de/bgb/__641.html"
+    },
+    {
+      "title": "Gesetze im Internet: § 650m BGB (Abschlagszahlungen; Absicherung)",
+      "url": "https://www.gesetze-im-internet.de/bgb/__650m.html"
+    }
+  ],
+  "related": [
+    "blog/abnahme-handwerker-checkliste",
+    "blog/handwerkerrechnung-pruefen",
+    "ratgeber/angebot-verstehen"
+  ],
+  "relatedTitle": "Mehr zum Thema"
+}

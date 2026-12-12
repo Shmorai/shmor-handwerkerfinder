@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "slug": "blog/neue-fenster-lueftungskonzept",
   "type": "post",
   "date": "2026-10-15",
@@ -33,6 +33,14 @@
     {
       "h2": "Im Alltag",
       "html": "<p>Mehrmals täglich stoßlüften, Feuchtequellen begrenzen und die Luftfeuchte im Blick behalten. Mehr dazu in unserem Beitrag <a href=\"/blog/schimmel-vermeiden/\">Schimmel vermeiden</a> und auf der Seite <a href=\"/gewerke/fenster-tueren/\">Fenster und Türen</a>.</p>"
+    },
+    {
+      "h2": "Dichtere Fenster, mehr Feuchte: warum das Thema wichtig ist",
+      "html": "<p>Neue Fenster schließen deutlich dichter als alte. Das senkt Wärmeverluste, bedeutet aber auch, dass weniger Feuchte unbemerkt durch Fugen entweicht. Das Gebäudeenergiegesetz verlangt eine dichte Gebäudehülle (<a href=\"https://www.gesetze-im-internet.de/geg/__13.html\" rel=\"noopener\">§ 13 GEG</a>) und lässt die Vorgaben zum Mindestluftwechsel für Gesundheit und Beheizung ausdrücklich unberührt. Das GEG nennt dafür keine konkreten Lüftungsmengen; die Auslegung erfolgt nach den anerkannten Regeln der Technik, zum Beispiel der DIN 1946-6. Gesetzliche Vorgaben wurden zuletzt überarbeitet, prüfen Sie deshalb den aktuellen Stand (Dezember 2026) bei Ihrem Fachbetrieb oder Energieberater.</p><p>Ohne ausreichenden Luftaustausch steigt das Schimmelrisiko, besonders in Bädern, Schlafzimmern und Räumen mit Außenwandecken. Wie Sie vorbeugen, steht in unserem Beitrag <a href=\"/blog/schimmel-vermeiden/\">Schimmel vermeiden</a>.</p>"
+    },
+    {
+      "h2": "Fragen an den Fensterbauer vor der Auftragsvergabe",
+      "html": "<ul><li>Wird in meinem Fall ein <strong>Lüftungskonzept</strong> empfohlen, und wer erstellt es?</li><li>Welche <strong>Lüftungslösung</strong> kommt infrage: Fensterfalzlüfter, dezentrale Lüftungsgeräte oder eine zentrale Anlage?</li><li>Was ist im Angebot <strong>enthalten</strong>, und was kostet es zusätzlich?</li><li>Wie wird die <strong>Einbaufuge</strong> abgedichtet?</li><li>Werden Sie nach dem Einbau über <strong>richtiges Lüften</strong> informiert?</li></ul><p>Lassen Sie sich die Antworten ins Angebot schreiben und vergleichen Sie mehrere Offerten; wie das geht, zeigt <a href=\"/blog/angebote-richtig-vergleichen/\">Angebote richtig vergleichen</a>.</p>"
     }
   ],
   "sources": [
@@ -43,6 +51,10 @@
     {
       "title": "Umweltbundesamt",
       "url": "https://www.umweltbundesamt.de/"
+    },
+    {
+      "title": "Gesetze im Internet: § 13 GEG (Dichtheit)",
+      "url": "https://www.gesetze-im-internet.de/geg/__13.html"
     }
   ],
   "related": [
@@ -51,5 +63,15 @@
     "blog/schimmel-vermeiden"
   ],
   "relatedTitle": "Passend dazu",
-  "ctaTitle": "Welchen Handwerker suchen Sie?"
+  "ctaTitle": "Welchen Handwerker suchen Sie?",
+  "faqs": [
+    {
+      "q": "Brauche ich nach dem Fenstertausch immer eine Lüftungsanlage?",
+      "a": "Nicht in jedem Fall. Ob ein Lüftungskonzept empfohlen wird, hängt vom Umfang der Arbeiten und vom Gebäude ab. Lassen Sie sich vom Fensterbauer oder Energieberater beraten und halten Sie das Ergebnis schriftlich fest."
+    },
+    {
+      "q": "Reicht regelmäßiges Stoßlüften aus?",
+      "a": "Das hängt von Wohnung, Belegung und Gewohnheiten ab. Wer tagsüber nicht zu Hause ist, kann nicht regelmäßig lüften. Dann kann eine automatische Lösung sinnvoll sein; ein Fachbetrieb berät dazu."
+    }
+  ]
 }
